@@ -1,0 +1,1 @@
+{"root":["./db.ts","./types.ts","./useStudio.ts","./vite.config.ts","./App.tsx","./Editor.tsx","./Home.tsx","./MediaImport.tsx","./Preview.tsx","./Timeline.tsx","./ToolPanel.tsx","./main.tsx"],"errors":true,"version":"5.8.3"}
